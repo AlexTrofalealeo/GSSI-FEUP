@@ -9,4 +9,4 @@
 * Cheat Sheet: [final](G1_Class02_PDC_CheatSheet.pdf) | [docs](https://docs.google.com/document/d/1gGYnyKalTsc9ELEK8D5P2susWcYTZd6DsJ4i_NtxZAU/edit?usp=sharing)
 
 ## Class03
-* Case Setup: [final](G1_Class03_PDC.pdf) | [docs](https://docs.google.com/document/d/1XosCtdUXAmcuH_aa6mnWM6V9LxxeuzCsqG7erkxvqoM/edit?usp=sharing)
+* Application Portfolio Management: [final](G1_Class03_PDC.pdf) | [docs](https://docs.google.com/document/d/1XosCtdUXAmcuH_aa6mnWM6V9LxxeuzCsqG7erkxvqoM/edit?usp=sharing)
