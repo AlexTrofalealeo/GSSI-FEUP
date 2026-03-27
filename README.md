@@ -16,3 +16,6 @@
 
 ## Class05
 * Integration Map: [final](G1_Class05_PDC.pdf) | [docs](https://docs.google.com/document/d/1G9I1smwcWQanCu3IZa38HGAnUEooaDXC-3Y9yNtHpoM/edit?usp=sharing)
+
+## Class06
+* Data Domain: [final](G1_Class06_PDC.pdf) | [docs](https://docs.google.com/document/d/1oLcRmjcO2v-Yitpxgh43p8V-W6g7Ru0Hwxa4pqWIgEY/edit?usp=sharing)
