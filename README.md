@@ -21,7 +21,11 @@
 * Data Domain: [final](G1_Class06_PDC.pdf) | [docs](https://docs.google.com/document/d/1oLcRmjcO2v-Yitpxgh43p8V-W6g7Ru0Hwxa4pqWIgEY/edit?usp=sharing) → **`Grade: 20.00`**
 
 ## Class07
-* Architecture Governance: [final](G1_Class07_PDC.pdf) | [docs](https://docs.google.com/document/d/11wYNgQlzg3e8GqoI8_BDD4Ghb5BD0ctocK_-tS2Hfv4/edit?usp=sharing)
+* Architecture Governance: [final](G1_Class07_PDC.pdf) | [docs](https://docs.google.com/document/d/11wYNgQlzg3e8GqoI8_BDD4Ghb5BD0ctocK_-tS2Hfv4/edit?usp=sharing) → **`Grade: 20.00`**
 * Slides: [final](G1_Class07_PDC_Slides.pdf) | [slides](https://docs.google.com/presentation/d/1EB97Sn_-2K3bloUM3NW-6IW3VSqQS3FoidB3nKMjyKo/edit?usp=sharing)
 * Cheat Sheet: [final](G1_Class07_PDC_CheatSheet.pdf) | [docs](https://docs.google.com/document/d/1wzkvJW2E8nSaD2ic7aWykc7Fvgewkd8hO4bh_3JOElg/edit?usp=sharing)
 * PortoCare Example: [final](G1_Class07_PortoCare.pdf) | [docs](https://docs.google.com/document/d/1Zfz_hC-CuCglbFE7MD0jjK_2ZUQnPH7W7oXv1MpPq6E/edit?usp=sharing)
+
+## Class08
+* Delivery Models: [final](G1_Class08_PDC.pdf) | [docs](https://docs.google.com/document/d/1ERBzFinzTvwHtdPPJ8IlH9C7HmtXYxNnZDj4pQUtzu0/edit?usp=sharing)
+
