@@ -27,5 +27,8 @@
 * PortoCare Example: [final](G1_Class07_PortoCare.pdf) | [docs](https://docs.google.com/document/d/1Zfz_hC-CuCglbFE7MD0jjK_2ZUQnPH7W7oXv1MpPq6E/edit?usp=sharing)
 
 ## Class08
-* Delivery Models: [final](G1_Class08_PDC.pdf) | [docs](https://docs.google.com/document/d/1ERBzFinzTvwHtdPPJ8IlH9C7HmtXYxNnZDj4pQUtzu0/edit?usp=sharing)
+* Delivery Models: [final](G1_Class08_PDC.pdf) | [docs](https://docs.google.com/document/d/1ERBzFinzTvwHtdPPJ8IlH9C7HmtXYxNnZDj4pQUtzu0/edit?usp=sharing) → **`Grade: 20.00`**
+
+## Class09
+* DevOps, Operations and Reliability: [final](G1_Class09_PDC.pdf) | [docs](https://docs.google.com/document/d/1qAS5JT3GDuNsEYebHb6H-V23U-igte0eojq0XhuCTUg/edit?usp=sharing)
 
