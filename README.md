@@ -30,5 +30,8 @@
 * Delivery Models: [final](G1_Class08_PDC.pdf) | [docs](https://docs.google.com/document/d/1ERBzFinzTvwHtdPPJ8IlH9C7HmtXYxNnZDj4pQUtzu0/edit?usp=sharing) → **`Grade: 20.00`**
 
 ## Class09
-* DevOps, Operations and Reliability: [final](G1_Class09_PDC.pdf) | [docs](https://docs.google.com/document/d/1qAS5JT3GDuNsEYebHb6H-V23U-igte0eojq0XhuCTUg/edit?usp=sharing)
+* DevOps, Operations and Reliability: [final](G1_Class09_PDC.pdf) | [docs](https://docs.google.com/document/d/1qAS5JT3GDuNsEYebHb6H-V23U-igte0eojq0XhuCTUg/edit?usp=sharing) → **`Grade: 20.00`**
+
+## Class10
+* Cloud, costs, lock-in + FinOps guardrails: [final](G1_Class10_PDC.pdf) | [docs](https://docs.google.com/document/d/1DHqDboyfDYpuEYKTdkJE3C9931aFSAm5kixTnIfyhIY/edit?usp=sharing)
 
