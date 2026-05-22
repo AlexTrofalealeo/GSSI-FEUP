@@ -33,5 +33,8 @@
 * DevOps, Operations and Reliability: [final](G1_Class09_PDC.pdf) | [docs](https://docs.google.com/document/d/1qAS5JT3GDuNsEYebHb6H-V23U-igte0eojq0XhuCTUg/edit?usp=sharing) → **`Grade: 20.00`**
 
 ## Class10
-* Cloud, costs, lock-in + FinOps guardrails: [final](G1_Class10_PDC.pdf) | [docs](https://docs.google.com/document/d/1DHqDboyfDYpuEYKTdkJE3C9931aFSAm5kixTnIfyhIY/edit?usp=sharing)
+* Cloud, costs, lock-in + FinOps guardrails: [final](G1_Class10_PDC.pdf) | [docs](https://docs.google.com/document/d/1DHqDboyfDYpuEYKTdkJE3C9931aFSAm5kixTnIfyhIY/edit?usp=sharing) → **`Grade: 18.00`**
+
+## Class11
+* STRIDE light: [final](G1_Class11_PDC.pdf) | [docs](https://docs.google.com/document/d/1YF4F10XzYHIPqJ0_5SppMkdkkVVpiBQr21mPJJffgpA/edit?usp=sharing)
 
