@@ -36,5 +36,8 @@
 * Cloud, costs, lock-in + FinOps guardrails: [final](G1_Class10_PDC.pdf) | [docs](https://docs.google.com/document/d/1DHqDboyfDYpuEYKTdkJE3C9931aFSAm5kixTnIfyhIY/edit?usp=sharing) → **`Grade: 18.00`**
 
 ## Class11
-* STRIDE light: [final](G1_Class11_PDC.pdf) | [docs](https://docs.google.com/document/d/1YF4F10XzYHIPqJ0_5SppMkdkkVVpiBQr21mPJJffgpA/edit?usp=sharing)
+* STRIDE light: [final](G1_Class11_PDC.pdf) | [docs](https://docs.google.com/document/d/1YF4F10XzYHIPqJ0_5SppMkdkkVVpiBQr21mPJJffgpA/edit?usp=sharing) → **`Grade: 19.00`**
+
+## Class12
+* Business Continuity and Resilience: [final](G1_Class12_PDC.pdf) | [docs](https://docs.google.com/document/d/1vcXSDi3gcPyg_ejt1wU8aD3H6544Ye6nh8-PYdG3sPc/edit?usp=sharing)
 
