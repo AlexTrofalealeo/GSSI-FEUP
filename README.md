@@ -1,4 +1,10 @@
-# FEUP | M.EIC > Information Systems Management
+# GSSI (Gestão de Sistemas de Informação) 2025/2026
+
+> This repository contains the practical assignments for the **`Information Systems Management (GSSI)`** course in the **`Master's in Informatics and Computing Engineering (MEIC)`** at **`FEUP (Faculdade de Engenharia da Universidade do Porto)`**, academic year 2025/2026.
+
+#### Group - g1
+* Alexandre Santos - [AlexTrofalealeo](https://github.com/AlexTrofalealeo)
+* Martim Moniz - [Eloymtm](https://github.com/Eloymtm)
 
 ## Class01
 * Case Setup: [final](G1_Class01_CaseSetup.pdf) → **`Grade: 18.00`**
